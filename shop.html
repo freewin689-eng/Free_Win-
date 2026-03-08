@@ -1,0 +1,51 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Free Win</title>
+    <style>
+        /* (تنسيق CSS موحد لجميع الصفحات) */
+        body { background-color: #222831; margin: 0; padding: 0; font-family: 'Segoe UI', sans-serif; -webkit-tap-highlight-color: transparent; color: white; }
+        .top-bar { display: flex; justify-content: center; align-items: center; padding: 15px 0; background-color: #1a1e24; border-bottom: 1px solid #393e46; position: sticky; top: 0; z-index: 1000; }
+        .points-container { background-color: #393e46; padding: 6px 20px; border-radius: 20px; display: flex; align-items: center; gap: 8px; border: 2px solid #32CD32; box-shadow: 0 0 12px rgba(50, 205, 50, 0.3); }
+        .points-amount { color: #eeeeee; font-weight: bold; font-size: 18px; }
+        .currency-symbol { color: #32CD32; font-weight: bold; font-size: 20px; }
+        .navigation-bar { display: flex; width: 100%; background-color: #1a1e24; position: fixed; bottom: 0; padding: 8px 0; border-top: 1px solid #393e46; justify-content: space-around; }
+        .nav-item { width: 30%; display: flex; flex-direction: column; align-items: center; justify-content: center; padding: 12px 0; border-radius: 15px; transition: all 0.2s ease; text-decoration: none; }
+        .nav-item:active { transform: scale(0.92); background-color: rgba(255, 255, 255, 0.1); }
+        #active-page { background-color: rgba(255, 255, 255, 0.1); }
+        .nav-item img { width: 28px; height: 28px; margin-bottom: 6px; filter: invert(1); }
+        .nav-item span { color: #eeeeee; font-size: 11px; font-weight: 600; }
+        .main-content { text-align: center; padding-top: 50px; }
+    </style>
+</head>
+<body>
+    <div class="top-bar">
+        <div class="points-container">
+            <span class="points-amount">1,250</span>
+            <span class="currency-symbol">$</span>
+        </div>
+    </div>
+
+    <div class="main-content">
+        <h1 style="color: #00adb5;">المتجر</h1>
+        <p>استبدل أرباحك ببطاقات هدايا</p>
+    </div>
+
+    <nav class="navigation-bar">
+        <a href="shop.html" class="nav-item" id="active-page">
+            <img src="ultra-minimalist--single-line-art-simplified-gift-.png">
+            <span>المتجر</span>
+        </a>
+        <a href="index.html" class="nav-item">
+            <img src="2d-minimalist-icon-of-a-magnifying-glass-with-a-pe.png">
+            <span>العروض</span>
+        </a>
+        <a href="inventery.html" class="nav-item">
+            <img src="2d-minimalist-vector-icon-of-a-stylized-backpack--.png">
+            <span>المخزن</span>
+        </a>
+    </nav>
+</body>
+</html>
